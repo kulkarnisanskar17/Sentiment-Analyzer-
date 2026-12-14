@@ -1,4 +1,5 @@
 # Sentiment Analysis: BiLSTM vs BiGRU
+![Tech Stack](https://skillicons.dev/icons?i=py,js,tensorflow,flask)
 
 Binary sentiment classification is performed on the Sentiment140 dataset (1.6M tweets). A tuned bidirectional LSTM is compared against a tuned bidirectional GRU, and a small web app is provided for live predictions.
 
